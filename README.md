@@ -1,8 +1,10 @@
 # 深空当铺 Mod · 米塔角色合集
 
-帽子米塔和米拉会作为顾客来到《深空当铺》（Probably Stolen）。两位角色各有角色图、中文对话和专属对话框，并保留各自原版顾客的交易流程。
+**[下载米塔角色合集（一个 ZIP，包含全部角色）](https://github.com/Aoogle-Zeroer/DeepSpacePawnshop-Mod-Player/raw/refs/heads/main/MitaCollection-MILA-5.zip)**
 
-**[下载双角色合集 MitaCollection-MILA-5.zip](https://github.com/Aoogle-Zeroer/DeepSpacePawnshop-Mod-Player/raw/refs/heads/main/MitaCollection-MILA-5.zip)** · [SHA-256 校验](SHA256SUMS.txt) · 已验证 Steam **1.0.1.5（BuildID 27316719）**
+一个 `MitaCollection` 文件夹、一个游戏内启用项，即可加载本合集当前全部角色：**帽子米塔和米拉**。两位角色各有角色图、中文对话和专属对话框。
+
+已验证 Steam **1.0.1.5（BuildID 27316719）** · [SHA-256 校验（可选）](SHA256SUMS.txt)
 
 ## 两位角色
 
@@ -24,16 +26,20 @@
 
 ## 安装合集
 
-1. 下载上面的合集 ZIP 并退出游戏。在 Steam 库右键游戏，选择「管理 → 浏览本地文件」。
-2. 如果已装帽子米塔或米拉单角色版，先将旧 Mod 文件夹移到 `Mods` 外备份。独立版与合集不能同时启用。
-3. 解压后把整个 `MitaCollection` 放入游戏的 `Mods` 目录。确认 `Mods/MitaCollection/manifest.xml` 与 `MitaCollection.dll` 同层。
-4. 启动游戏，在 Mods 菜单启用「米塔角色合集」，按提示审核或重启。一个启用项即可加载两个角色。
+1. 下载首页的 `MitaCollection-MILA-5.zip`，退出游戏。在 Steam 库右键游戏，选择「管理 → 浏览本地文件」。
+2. 解压后，把整个 `MitaCollection` 文件夹放入游戏的 `Mods` 目录。若已安装旧合集或单角色版，先将旧文件夹移出 `Mods` 并备份。安装后应能看到 `Mods/MitaCollection/manifest.xml`，且 DLL 与清单同层。
+3. 启动游戏，在 Mods 菜单启用 **「米塔角色合集」**。如果游戏要求审核或重启，按提示操作。帽子米塔和米拉共用这一个启用项，之后按各自的原版顾客生成规则到访。
+
+ZIP 内已包含合集 DLL、清单、中文本地化和角色资源。页面上的配图与校验表仅供预览或核对。
 
 更新或卸载时先退出游戏，再移出原 `Mods/MitaCollection` 目录。其他 Steam 版本和修改同一顾客或交易规则的 Mod 组合尚未验证。
 
-## 历史下载：帽子米塔单角色版
+<details>
+<summary>旧版归档：帽子米塔单角色版</summary>
 
-[下载 HatMita-M8.zip](https://github.com/Aoogle-Zeroer/DeepSpacePawnshop-Mod-Player/raw/refs/heads/main/HatMita-M8.zip)。此版本解压到 `Mods/DeepSpacePawnshopMod`，在游戏内启用「帽子米塔」。
+[HatMita-M8.zip](https://github.com/Aoogle-Zeroer/DeepSpacePawnshop-Mod-Player/raw/refs/heads/main/HatMita-M8.zip) 供旧版本回退使用，安装目录为 `Mods/DeepSpacePawnshopMod`。使用角色合集时请将独立版移出 `Mods`。
+
+</details>
 
 ## 鸣谢与声明
 
