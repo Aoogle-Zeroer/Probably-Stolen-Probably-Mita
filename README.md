@@ -1,46 +1,41 @@
 # 深空当铺 Mod · 帽子米塔
 
-**「老板，今天也见面啦！」**
+**「是因为生意好，还是因为我来了？」**
 
-帽子米塔是《深空当铺》（Probably Stolen）的自定义顾客。一顶猫耳帽、一句「喵～」，还有一份想买好吃的清单。她沿用探险供应商的到访和交易流程，带着自己的像素角色图、中文台词和「夜猫」对话框来到你的柜台。
+戴着猫耳帽的帽子米塔会来你的当铺买好吃的。她是《深空当铺》（Probably Stolen）的自定义顾客，沿用原版探险供应商的生成和交易流程，自带像素角色图、中文台词和「夜猫」对话框。
 
-<p align="center">
-  <img src="images/hat_mita.png" width="640" alt="帽子米塔的游戏角色精灵图，戴着蓝色猫耳帽，身穿红色上衣">
-</p>
+![帽子米塔在店铺柜台说话，画面中显示蓝色名称牌和酒红色正文框](images/hat-mita-in-game.png)
 
-**玩家版 M8** · 已验证 Steam 版 **1.0.1.5（BuildID 27316719）**
+*游戏实机截图。*
 
-[下载 HatMita-M8.zip](https://github.com/Aoogle-Zeroer/DeepSpacePawnshop-Mod-Player/raw/refs/heads/main/HatMita-M8.zip) · [下载校验](./SHA256SUMS.txt)
+[下载 HatMita-M8.zip](https://github.com/Aoogle-Zeroer/DeepSpacePawnshop-Mod-Player/raw/refs/heads/main/HatMita-M8.zip) · [SHA-256 校验](./SHA256SUMS.txt) · 已验证 Steam **1.0.1.5（BuildID 27316719）**
 
-## 这个 Mod 有什么
+## 角色与对话框设计
 
-- **角色与演出**　帽子米塔替换原版探险供应商，使用专属角色图，沿用原版进场、待机和离场动画。
-- **专属中文对话**　每次到访随机抽取一组开场白。成交、议价、预算不足以及不收非食品时，也有对应的角色台词。
-- **「夜猫」对话框**　她说话时会显示专属名称牌和酒红色正文框。普通顾客继续使用原版界面。
-- **专属交易加成**　她只按原版规则收购食品。每次到访的初始预算在原版最终预算基础上增加 **52%**。符合规则的食品享有「帽子米塔的爱慕」，给市场价格修正加 **25 个百分点**。展开交易属性的「特殊人物」栏目即可查看。
+| 帽子米塔角色图 | 夜猫名称牌 | 酒红色正文框 |
+| --- | --- | --- |
+| ![戴猫耳帽的帽子米塔角色精灵图](images/hat_mita.png) | ![夜猫名称牌设计](images/hat_mita_nameplate_192x160.png) | ![酒红色正文框设计](images/hat_mita_dialogue_panel_192x160.png) |
 
-<table>
-  <tr>
-    <th>夜猫名称牌</th>
-    <th>酒红色正文框</th>
-  </tr>
-  <tr>
-    <td><img src="images/hat_mita_nameplate_192x160.png" width="176" alt="夜猫名称牌素材"></td>
-    <td><img src="images/hat_mita_dialogue_panel_192x160.png" width="176" alt="酒红色对话框素材"></td>
-  </tr>
-</table>
+- **专属中文台词**　每次到访从多组开场白中随机选一组，卖出食品、议价、预算不足和品类拒收时也有对应台词。
+- **专属交易加成**　帽子米塔按探险供应商的原版资格收购食品。她的初始预算比原版多 **52%**。符合资格的食品享有「帽子米塔的爱慕」，给市场价格修正增加 **25 个百分点**，和零售、事件修正相加。展开交易属性的「特殊人物」栏目即可查看。
 
-以上图片为 Mod 内使用的角色和界面素材。
+## 下载和安装
 
-## 怎么遇到帽子米塔
+1. 下载 [HatMita-M8.zip](https://github.com/Aoogle-Zeroer/DeepSpacePawnshop-Mod-Player/raw/refs/heads/main/HatMita-M8.zip)。
+2. 退出游戏。在 Steam 库右键游戏，选「管理 → 浏览本地文件」。解压后把整个 `DeepSpacePawnshopMod` 文件夹放进游戏的 `Mods`。没有 `Mods` 时可以新建。
+3. 确认文件位于 `游戏目录/Mods/DeepSpacePawnshopMod/manifest.xml`，DLL 和清单同层。启动游戏，在 Mods 菜单启用「帽子米塔」，按提示审核或重启。
 
-把食品摆进展示柜，按原版条件吸引探险供应商，或者在买家推荐服务中等到该顾客。她按原版条件自然到访，刚读档或开门时未必马上出现。见到她后，把愿意出售的食品拿到交易台即可。
+## 游戏里怎么遇到她
 
-## 安装与卸载
+把食品放进展示柜，依原版规则吸引探险供应商，或通过买家推荐服务等候她到访。她沿用探险供应商这一顾客身份，开店后首位顾客仍可能是别人。
 
-1. 下载 [HatMita-M8.zip](https://github.com/Aoogle-Zeroer/DeepSpacePawnshop-Mod-Player/raw/refs/heads/main/HatMita-M8.zip)，然后完全退出游戏。
-2. 在 Steam 库中右键游戏，选「管理 → 浏览本地文件」。解压 ZIP，将整个 `DeepSpacePawnshopMod` 文件夹放进游戏目录的 `Mods`。已有旧版时，先把旧文件夹备份到 `Mods` 之外。
-3. 确认 `Mods/DeepSpacePawnshopMod/manifest.xml` 与 `DeepSpacePawnshopMod.dll` 在同一层。启动游戏，在 Mods 菜单启用「帽子米塔」，按游戏提示重启。
-4. 卸载时，先退出游戏，再移除 `Mods/DeepSpacePawnshopMod` 文件夹。
+## 更新、卸载和常见问题
 
-[SHA256SUMS.txt](./SHA256SUMS.txt) 用于核对 ZIP 的 SHA-256，安装时只需使用 ZIP。
+- **更新**　退出游戏，把旧 Mod 文件夹移到 `Mods` 外备份，再放入新版。
+- **卸载**　退出游戏，移除 `Mods/DeepSpacePawnshopMod` 文件夹。
+- **菜单里找不到**　检查 ZIP 是否完全解压、文件夹是否多套了一层，以及清单和 DLL 是否同层。
+- **兼容性**　目前已验证 Steam 1.0.1.5。其他版本尚未验证。其他 Mod 若替换同一顾客或调整同一价格规则，组合效果尚未验证。
+
+## 鸣谢与声明
+
+感谢《Probably Stolen》开发团队提供内置 ModLoader，也感谢参与实机验收的玩家。游戏截图由项目用户提供，角色和界面配图来自该 Mod 的运行素材。本项目为非官方 Mod，与原游戏开发团队无隶属关系。
