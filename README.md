@@ -1,12 +1,18 @@
 # 深空当铺 Mod · 米塔角色合集
 
-**[下载米塔角色合集（一个 ZIP，包含全部角色）](https://github.com/Aoogle-Zeroer/DeepSpacePawnshop-Mod-Player/raw/refs/heads/main/MitaCollection-Five-Characters.zip)**
+**[下载米塔角色合集（五位角色和帽子米塔玩偶）](https://github.com/Aoogle-Zeroer/DeepSpacePawnshop-Mod-Player/raw/refs/heads/main/MitaCollection-ITEM-4.zip)**
 
 一个 `MitaCollection` 文件夹、一个游戏内启用项，即可加载本合集当前全部角色：**帽子米塔、米拉、短发米塔、瞌睡米塔和疯狂米塔**。五位角色各有角色图、中文对话和专属对话框。
 
 已验证 Steam **1.0.1.5（BuildID 27316719）** · [SHA-256 校验（可选）](SHA256SUMS.txt)
 
-本次五角色合集已实机确认疯狂米塔的验收结果。瞌睡米塔待完整验收，本包的 Scanner 结果待确认。
+ITEM-4 版已通过 20 项实机验收，覆盖五位角色、模组扫描、玩偶交易和存读档。
+
+## 帽子米塔玩偶
+
+目前只能通过 F9 → Spawn → Open Debug Spawner 输入 `dsp_items_hat_mita_doll` 生成。玩偶占 2×2 格，基础价值为 520，属于奢侈品。暂时没有常规获取或角色赠送途径。
+
+请先备份存档，单独使用合集测试槽。不要同时启用独立物品版 MitaItems 或独立角色版。跨版本迁移及持有玩偶时停用再启用的恢复效果尚未验证。
 
 ## 五位角色
 
@@ -34,16 +40,18 @@
 
 ## 安装合集
 
-1. 下载首页的 `MitaCollection-Five-Characters.zip`，退出游戏。在 Steam 库右键游戏，选择「管理 → 浏览本地文件」。
+1. 下载首页的 `MitaCollection-ITEM-4.zip`，退出游戏。在 Steam 库右键游戏，选择「管理 → 浏览本地文件」。
 2. 解压后，把整个 `MitaCollection` 文件夹放入游戏的 `Mods` 目录。若已安装旧合集或单角色版，先将旧文件夹移出 `Mods` 并备份。安装后应能看到 `Mods/MitaCollection/manifest.xml`，且 DLL 与清单同层。
 3. 启动游戏，在 Mods 菜单启用 **「米塔角色合集」**。如果游戏要求审核或重启，按提示操作。五位角色共用这一个启用项，之后按各自的原版顾客生成规则到访。
 
-ZIP 内已包含合集 DLL、清单、中文本地化和角色资源。页面上的配图与校验表仅供预览或核对。
+ZIP 内已包含合集 DLL、清单、本地化文件、角色和玩偶资源。页面上的配图与校验表仅供预览或核对。
 
 更新或卸载时先退出游戏，再移出原 `Mods/MitaCollection` 目录。其他 Steam 版本和修改同一顾客或交易规则的 Mod 组合尚未验证。
 
 <details>
 <summary>旧版归档与回退</summary>
+
+[MitaCollection-Five-Characters.zip](https://github.com/Aoogle-Zeroer/DeepSpacePawnshop-Mod-Player/raw/refs/heads/main/MitaCollection-Five-Characters.zip) 为不含玩偶的五角色版。
 
 [MitaCollection-Three-Characters.zip](https://github.com/Aoogle-Zeroer/DeepSpacePawnshop-Mod-Player/raw/refs/heads/main/MitaCollection-Three-Characters.zip) 包含帽子米塔、米拉与短发米塔。
 
