@@ -1,1 +1,1 @@
-e4a45b4d3f86ed6485c9e7b7ad5737351c9b3c0c3d48f8d9c267c9888d2cbe8f  MitaCollection-DEBUG-F9.zip
+fddaafd2d3cc457664fc634839ab629efaf8c3ccaea82cd4cc832869a0f4e4c5  MitaCollection-0.3.0.zip
