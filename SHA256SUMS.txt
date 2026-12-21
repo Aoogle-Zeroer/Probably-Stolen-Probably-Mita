@@ -1,1 +1,1 @@
-fddaafd2d3cc457664fc634839ab629efaf8c3ccaea82cd4cc832869a0f4e4c5  MitaCollection-0.3.0.zip
+4814f40dd9d66c39c0ff40774bfea747c5e018718355d7dbb54ba890d1a096f7  MitaCollection-0.4.0.zip
