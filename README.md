@@ -1,10 +1,12 @@
 # 可能是米塔 · 深空当铺 Mod
 
-**[下载 0.4.0 玩家版 ZIP](https://github.com/Aoogle-Zeroer/DeepSpacePawnshop-Mod-Player/raw/refs/heads/main/MitaCollection-0.4.0.zip)** · [SHA-256](SHA256SUMS.txt)
+**[下载 0.5.0 玩家版 ZIP](https://github.com/Aoogle-Zeroer/Probably-Stolen-Probably-Mita/raw/refs/heads/main/MitaCollection-0.5.0.zip)** · [SHA-256](SHA256SUMS.txt)
+
+**0.5.0 测试候选** · 新增疯狂米塔的卡带、读取机和异常数据区，迷你发射仓基础价降至 1200。离线检查通过，尚待实机验收。请先备份存档，使用独立测试档。
 
 此包不含合集 F9 测试工具。解压后，将整个 `MitaCollection` 文件夹放进 `Probably Stolen/Mods`。已订阅工坊版本的玩家，请先确保同一时间只加载一份合集。升级前请备份存档，旧版可能无法读取新增物品。
 
-适配游戏 1.0.1.5（BuildID 27316719）。本次更新仅适用于 GitHub 下载包，Steam 工坊版本独立维护。0.4.0 含测试工具的开发基线已通过玩家实机验收，本下载包另行关闭工具编译并通过离线校验。
+适配游戏 1.0.1.5（BuildID 27316719）。本次更新仅适用于 GitHub 下载包，Steam 工坊版本独立维护。
 
 ## 帽子米塔的奇妙探险
 
@@ -43,7 +45,7 @@
 
 ## 安装合集
 
-1. 下载首页的 `MitaCollection-0.4.0.zip`，退出游戏。在 Steam 库右键游戏，选择「管理 → 浏览本地文件」。
+1. 下载首页的 `MitaCollection-0.5.0.zip`，退出游戏。在 Steam 库右键游戏，选择「管理 → 浏览本地文件」。
 2. 解压后，把整个 `MitaCollection` 文件夹放入游戏的 `Mods` 目录。若已安装旧合集或单角色版，先将旧文件夹移出 `Mods` 并备份。安装后应能看到 `Mods/MitaCollection/manifest.xml`，且 DLL 与清单同层。
 3. 启动游戏，在 Mods 菜单启用 **「可能是米塔」**。如果游戏要求审核或重启，按提示操作。五位角色共用这一个启用项，之后按各自的原版顾客生成规则到访。
 
