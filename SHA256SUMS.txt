@@ -1,3 +1,4 @@
+67b7ec2bdf219d86c3d7c27f0f5ea7030670a2b3eb9fa4385fad8c9f17d4b1ef  MitaCollection-0.6.0.zip
 7ba805688e4025692eaa5ebb8bc90801458946842d05325c1db8e7377c2a67ae  MitaCollection-0.5.1.zip
 a976532916ae651beaa68e0fb29e059048fd77939bce0f2dee6a96ad46a52acb  MitaCollection-0.5.0.zip
 4814f40dd9d66c39c0ff40774bfea747c5e018718355d7dbb54ba890d1a096f7  MitaCollection-0.4.0.zip
