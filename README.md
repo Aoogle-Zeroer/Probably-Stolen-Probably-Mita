@@ -1,13 +1,14 @@
 # 可能是米塔 · 深空当铺 Mod
 
-**[下载 0.5.0 玩家版 ZIP](https://github.com/Aoogle-Zeroer/Probably-Stolen-Probably-Mita/raw/refs/heads/main/MitaCollection-0.5.0.zip)** · [SHA-256](SHA256SUMS.txt)
+**[下载 0.5.1 玩家版 ZIP](https://github.com/Aoogle-Zeroer/Probably-Stolen-Probably-Mita/raw/refs/heads/main/MitaCollection-0.5.1.zip)** · [SHA-256](SHA256SUMS.txt)
 
-**0.5.0 测试更新 · Review15**（游戏 1.0.2.2，BuildID 27617545） · 已通过离线检查，仍待实机验收。建议先备份存档，用独立测试档体验。
+**0.5.1 螺丝刀修复**（游戏 1.0.2.2，BuildID 27617545） · 已通过离线检查，仍待实机验收。建议先备份存档，用独立测试档体验。
 
+- 修复螺丝刀无法拆解报废系统模块、拆卸破损机器螺丝和分解高级枪械的问题。米塔卡带拆解规则保持不变。
 - 短发米塔每次来店都会出售读卡器。先按「解析」查看卡带用途，放入材料后按「读取」即可匹配配方。卡带每升一级多一项天赋。
 - 每张红色贴纸随机列出五种商品。预约满七天后，记得在疯狂米塔首次来访时兑现。
 - 前往异常数据区需要两块星星饼干、一块奶酪和八格电。探险家卡带可让小帽子额外寻找指定物资。
-- [Steam 创意工坊 1.2.1](https://steamcommunity.com/sharedfiles/filedetails/?id=3859628314) 与 GitHub 玩家版使用同一份无 F9 程序。请只启用一份合集。
+- [Steam 创意工坊 1.2.2](https://steamcommunity.com/sharedfiles/filedetails/?id=3859628314) 与 GitHub 玩家版使用同一份无 F9 程序。请只启用一份合集。
 
 此包不含合集 F9 测试工具。解压后，将整个 `MitaCollection` 文件夹放进 `Probably Stolen/Mods`。已订阅工坊版本的玩家，请先确保同一时间只加载一份合集。升级前请备份存档，旧版可能无法读取新增物品。
 
@@ -48,7 +49,7 @@
 
 ## 安装合集
 
-1. 下载首页的 `MitaCollection-0.5.0.zip`，退出游戏。在 Steam 库右键游戏，选择「管理 → 浏览本地文件」。
+1. 下载首页的 `MitaCollection-0.5.1.zip`，退出游戏。在 Steam 库右键游戏，选择「管理 → 浏览本地文件」。
 2. 解压后，把整个 `MitaCollection` 文件夹放入游戏的 `Mods` 目录。若已安装旧合集或单角色版，先将旧文件夹移出 `Mods` 并备份。安装后应能看到 `Mods/MitaCollection/manifest.xml`，且 DLL 与清单同层。
 3. 启动游戏，在 Mods 菜单启用 **「可能是米塔」**。如果游戏要求审核或重启，按提示操作。五位角色共用这一个启用项，之后按各自的原版顾客生成规则到访。
 
